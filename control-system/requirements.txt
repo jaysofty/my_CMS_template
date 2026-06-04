@@ -1,0 +1,33 @@
+npx create-next-app@latest control-system
+cd control-system
+
+npm install axios js-cookie react-hot-toast
+npm install -D tailwindcss@3 postcss autoprefixer
+npx tailwindcss init -p
+npm install daisyui
+npm install jsonwebtoken bcryptjs cookie
+
+npm install prisma@6.19.3 @prisma/client@6.19.3
+npx prisma init
+
+// push database schema
+npx prisma migrate dev --name init
+
+npx prisma generate
+npx prisma db push
+npx prisma db seed
+
+
+
+npm install @tanstack/react-query
+npm install resend
+
+npm install jsonwebtoken
+npm install --save-dev @types/jsonwebtoken
+npm install zustand
+npm install react-icons
+
+npm install -D ts-node typescript @types/node
+npm install -D tsx
+
+npm install lucide-react
